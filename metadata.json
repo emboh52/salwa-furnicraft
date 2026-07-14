@@ -1,0 +1,6 @@
+{
+  "name": "Salwa Furnicraft",
+  "description": "System Management and accounting platform for Salwa Furnicraft furniture workshops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
