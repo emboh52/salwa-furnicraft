@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/salwa-furnicraft/sw.js', { scope: '/salwa-furnicraft/' })})}
